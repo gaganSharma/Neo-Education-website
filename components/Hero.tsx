@@ -19,14 +19,12 @@ export default function Hero() {
           className="absolute top-20 left-20 w-64 h-64 bg-neon-cyan/20 rounded-full floating-shape"
         ></motion.div>
         <motion.div
-          style={{ y: y2 }}
+          style={{ y: y2, animationDelay: '2s' }}
           className="absolute bottom-20 right-20 w-48 h-48 bg-electric-blue/20 rounded-full floating-shape"
-          style={{ animationDelay: '2s' }}
         ></motion.div>
         <motion.div
-          style={{ y: y1 }}
+          style={{ y: y1, animationDelay: '4s' }}
           className="absolute top-1/2 left-10 w-32 h-32 bg-neon-cyan/30 rounded-full floating-shape"
-          style={{ animationDelay: '4s' }}
         ></motion.div>
         
         {/* Light Streaks */}
