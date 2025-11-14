@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 248 250 252;
+    --foreground: 10 15 36;
+    --card: 255 255 255;
+    --card-foreground: 10 15 36;
+    --popover: 255 255 255;
+    --popover-foreground: 10 15 36;
+    --primary: 10 15 36;
+    --primary-foreground: 248 250 252;
+    --secondary: 31 79 255;
+    --secondary-foreground: 248 250 252;
+    --muted: 229 244 255;
+    --muted-foreground: 10 15 36;
+    --accent: 0 224 255;
+    --accent-foreground: 10 15 36;
+    --destructive: 239 68 68;
+    --destructive-foreground: 248 250 252;
+    --border: 229 244 255;
+    --input: 229 244 255;
+    --ring: 0 224 255;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+.font-sora {
+  font-family: 'Sora', sans-serif;
+}
+
+.font-inter {
+  font-family: var(--font-inter), sans-serif;
+}
+
+.font-jetbrains {
+  font-family: var(--font-jetbrains-mono), monospace;
+}
+
+.glass-panel {
+  @apply bg-white/20 backdrop-blur-lg border border-white/30;
+}
+
+.neon-glow {
+  box-shadow: 0 0 20px rgba(0, 224, 255, 0.35);
+}
+
+.neon-border {
+  @apply border-accent shadow-[0_0_20px_rgba(0,224,255,0.35)];
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(180deg); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { 
+    box-shadow: 0 0 20px rgba(0, 224, 255, 0.35);
+  }
+  50% { 
+    box-shadow: 0 0 40px rgba(0, 224, 255, 0.8), 0 0 80px rgba(0, 224, 255, 0.4);
+  }
+}
+
+@keyframes streak {
+  0% { transform: translateX(-100%); opacity: 0; }
+  50% { opacity: 1; }
+  100% { transform: translateX(100vw); opacity: 0; }
+}
+
+.floating-shape {
+  animation: float 6s ease-in-out infinite;
+}
+
+.glow-pulse {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.light-streak {
+  animation: streak 3s linear infinite;
+}
